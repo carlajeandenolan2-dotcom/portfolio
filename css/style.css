@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 18px;
+    background: #171414;
+    color: #eee;
+}
+
+/* HEADER */
+header {
+    color: #000000;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    background-image: url('/assets/images/headerbackground.jpg') ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 100px ;
+}
+
+header h1 {
+    text-shadow: 3px 3px rgb(255, 0, 0);
+    font-size: 50px;;
+}
+
+header p {
+    color: #000000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0%;
+    background: #000000;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff7e1c;
+    transform: scale(1.20);   /* slight zoom */
+    text-decoration: underline;
+}
+
+/* SECTION */
+
+ #home p{
+    text-align: justify;
+}
+#menu h2{
+    /* form left(default) to center */
+    text-align: center; 
+}
+#menu h3{
+    color: aqua;
+}
+
+#contact h2{
+ text-align: center;
+}
+
+section{
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #1c1c1c;
+    border-radius: 10px;
+}
+
+
+/* HEADINGS */
+h2 {
+    color: #ff9800;
+    margin-bottom: 10px;
+}
+
+/* IMAGE */
+img {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* LIST */
+ul, ol {
+    margin-left: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+th {
+    border: 5px solid;
+    background: #ff9800;
+    color: black;
+}
+
+td, th {
+    padding: 10px;
+    border: 3px solid #444;
+    text-align: center;
+}
+
+/* MEDIA */
+video, audio {
+    padding: 10px;
+    width: 80%;
+    display: block;
+    margin: 10px auto;
+}
+
+/* FORM */
+form {
+    box-sizing: border-box;
+    border-radius: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    width: 90%;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+button {
+    width: 150px;
+    align-self: center;
+    background: #ff9800;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e68900; 
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #ff7300;
+    background: #000000;
+    
+}
+
+/* /MOBILE AND DESKTOP */
+@media screen and (min-width: 480px) and (max-width: 768px) { 
+  body {
+    background-color: rgb(24, 59, 24);
+  }
+}
